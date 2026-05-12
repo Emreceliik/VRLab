@@ -1,0 +1,197 @@
+{
+  "reactions": [
+    {
+      "name": "Su Oluşumu (H2O)",
+      "reactants": [
+        { "element": "H", "count": 2 },
+        { "element": "O", "count": 1 }
+      ],
+      "product": {
+        "type": "liquid",
+        "temperature": "hot",
+        "color": {
+          "r": 0.5,
+          "g": 0.7,
+          "b": 1.0,
+          "a": 0.6
+        }
+      }
+    },
+    {
+      "name": "Hidrojen Peroksit (H2O2)",
+      "reactants": [
+        { "element": "H", "count": 2 },
+        { "element": "O", "count": 2 }
+      ],
+      "product": {
+        "type": "liquid",
+        "temperature": "normal",
+        "color": {
+          "r": 0.8,
+          "g": 0.9,
+          "b": 1.0,
+          "a": 0.7
+        }
+      }
+    },
+    {
+      "name": "Tuz Kristali (NaCl)",
+      "reactants": [
+        { "element": "Na", "count": 1 },
+        { "element": "Cl", "count": 1 }
+      ],
+      "product": {
+        "type": "solid",
+        "temperature": "hot",
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      }
+    },
+    {
+      "name": "Tuz Çözeltisi (NaCl + H2O)",
+      "reactants": [
+        { "element": "NaCl", "count": 1 },
+        { "element": "H2O", "count": 1 }
+      ],
+      "product": {
+        "type": "liquid",
+        "temperature": "normal",
+        "color": {
+          "r": 0.9,
+          "g": 0.9,
+          "b": 1.0,
+          "a": 0.7
+        }
+      }
+    },
+    {
+      "name": "Karbondioksit (CO2)",
+      "reactants": [
+        { "element": "C", "count": 1 },
+        { "element": "O", "count": 2 }
+      ],
+      "product": {
+        "type": "gas",
+        "temperature": "cold",
+        "color": {
+          "r": 0.9,
+          "g": 0.9,
+          "b": 0.9,
+          "a": 0.3
+        }
+      }
+    },
+    {
+      "name": "Amonyak (NH3)",
+      "reactants": [
+        { "element": "N", "count": 1 },
+        { "element": "H", "count": 3 }
+      ],
+      "product": {
+        "type": "gas",
+        "temperature": "normal",
+        "color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.8,
+          "a": 0.4
+        }
+      }
+    },
+    {
+      "name": "Demir Oksit - Pas (Fe2O3)",
+      "reactants": [
+        { "element": "Fe", "count": 2 },
+        { "element": "O", "count": 3 }
+      ],
+      "product": {
+        "type": "solid",
+        "temperature": "hot",
+        "color": {
+          "r": 0.7,
+          "g": 0.3,
+          "b": 0.2,
+          "a": 1.0
+        }
+      }
+    },
+    {
+      "name": "Metanol (CH3OH)",
+      "reactants": [
+        { "element": "C", "count": 1 },
+        { "element": "H", "count": 4 },
+        { "element": "O", "count": 1 }
+      ],
+      "product": {
+        "type": "liquid",
+        "temperature": "normal",
+        "color": {
+          "r": 0.7,
+          "g": 0.8,
+          "b": 0.9,
+          "a": 0.5
+        },
+        "explosion": false
+      }
+    },
+    {
+      "name": "Hidrojen Patlaması (2H2 + O2 → 2H2O)",
+      "reactants": [
+        { "element": "H", "count": 4 },
+        { "element": "O", "count": 2 }
+      ],
+      "product": {
+        "type": "gas",
+        "temperature": "hot",
+        "color": {
+          "r": 1.0,
+          "g": 0.8,
+          "b": 0.5,
+          "a": 0.7
+        },
+        "explosion": true
+      }
+    },
+    {
+      "name": "Metan Patlaması (CH4 + 2O2 → CO2 + 2H2O)",
+      "reactants": [
+        { "element": "C", "count": 1 },
+        { "element": "H", "count": 4 },
+        { "element": "O", "count": 4 }
+      ],
+      "product": {
+        "type": "gas",
+        "temperature": "hot",
+        "color": {
+          "r": 1.0,
+          "g": 0.6,
+          "b": 0.2,
+          "a": 0.8
+        },
+        "explosion": true
+      }
+    },
+    {
+      "name": "Sodyum-Su Reaksiyonu (2Na + 2H2O → 2NaOH + H2)",
+      "reactants": [
+        { "element": "Na", "count": 2 },
+        { "element": "H2O", "count": 2 }
+      ],
+      "product": {
+        "type": "gas",
+        "temperature": "hot",
+        "color": {
+          "r": 1.0,
+          "g": 0.9,
+          "b": 0.3,
+          "a": 0.6
+        },
+        "explosion": true
+      }
+    }
+  ]
+}
